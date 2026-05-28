@@ -1,0 +1,71 @@
+{
+  "Authors": [
+    "Barri\u00e8re DA",
+    "Magalh\u00e3es R",
+    "Novais A",
+    "Marques P",
+    "Selingue E",
+    "Geffroy F",
+    "Marques F",
+    "Cerqueira J",
+    "Sousa JC",
+    "Boumezbeur F",
+    "Bottlaender M",
+    "Jay TM",
+    "Cachia A",
+    "Sousa N",
+    "M\u00e9riaux S"
+  ],
+  "Curators": [
+    "MacNicol E",
+    "Kim E"
+  ],
+  "Identifier": "SIGMAv2InVivo",
+  "License": "CC-BY 4.0 International. See LICENSE file",
+  "Name": "The in vivo SIGMA templates and atlases for the Wistar Rat Brain",
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/7829128",
+    "https://doi.org/10.1038/s41467-019-13575-7",
+    "https://doi.org/10.1038/s41592-023-02034-3"
+  ],
+  "Species": "Rattus norvegicus",
+  "TemplateFlowVersion": "1.0.0",
+  "res": {
+    "1": {
+      "name": "In Vivo T2w",
+      "origin": [
+        -9.44,
+        -17.81,
+        -6.765
+      ],
+      "shape": [
+        128,
+        218,
+        128
+      ],
+      "zooms": [
+        0.15,
+        0.15,
+        0.15
+      ]
+    },
+    "2": {
+      "name": "In Vivo DWI",
+      "origin": [
+        -11.625,
+        -12.175,
+        -10.825
+      ],
+      "shape": [
+        64,
+        40,
+        64
+      ],
+      "zooms": [
+        0.375,
+        0.5,
+        0.375
+      ]
+    }
+  }
+}

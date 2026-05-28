@@ -1,0 +1,223 @@
+Label index	Label name	Label color R	Label color G	Label color B
+1	corticofugal tract and corona radiata	255	52	39
+3	Subthalamic nucleus	0	0	255
+4	Molecular cell layer of the cerebellum	255	255	1
+5	"Cerebellum, unspecified"	0	255	255
+6	alveus of the hippocampus	255	0	255
+7	inferior cerebellar peduncle	52	255	13
+10	Cingulate area 2	29	104	235
+32	Entopeduncular nucleus	26	231	255
+33	"Ventricular system, unspecified"	2	44	255
+34	"medial lemniscus, unspecified"	212	255	0
+35	"facial nerve, unspecified"	255	25	240
+36	"anterior commissure, anterior limb"	124	252	0
+37	"anterior commissure, posterior limb"	255	186	0
+38	ventral hippocampal commissure	174	0	232
+40	Septal region	255	8	0
+41	optic nerve	48	218	0
+42	optic tract and optic chiasm	38	126	255
+43	Pineal gland	218	170	62
+45	Spinal cord	134	255	90
+46	commissure of the superior colliculus	33	230	255
+47	"Brainstem, unspecified"	153	83	255
+48	"Hypothalamic region, unspecified"	226	120	161
+50	Superficial gray layer of the superior colliculus	86	0	221
+51	Periaqueductal gray	7	255	89
+52	fornix	21	192	255
+53	mammillotegmental tract	238	186	0
+54	commissural stria terminalis	173	255	47
+55	Deeper layers of the superior colliculus	225	151	15
+56	Periventricular gray	235	87	255
+57	genu of the facial nerve	250	244	247
+58	Pontine nuclei	0	215	11
+59	fimbria of the hippocampus	0	255	29
+60	fasciculus retroflexus	244	67	69
+61	stria medullaris thalami	0	255	0
+62	stria terminalis	238	117	51
+63	posterior commissure	255	0	218
+64	Glomerular layer of the accessory olfactory bulb	15	109	230
+65	Glomerular layer of the olfactory bulb	255	227	0
+66	"Olfactory bulb, unspecified"	255	135	0
+67	corpus callosum and associated subcortical white matter	255	110	0
+68	brachium of the superior colliculus	188	32	173
+69	"inferior colliculus, commissure"	255	42	39
+70	Central canal	39	244	253
+71	Interpeduncular nucleus	63	192	255
+72	ascending fibers of the facial nerve	179	28	53
+73	"anterior commissure, intrabulbar part"	255	79	206
+74	Inferior olive	0	246	14
+75	Spinal trigeminal nucleus	91	241	255
+76	spinal trigeminal tract	250	128	114
+77	Frontal association cortex	206	211	7
+78	middle cerebellar peduncle	134	204	76
+79	transverse fibers of the pons	128	170	255
+80	habenular commissure	69	235	202
+81	Nucleus of the stria medullaris	222	7	237
+82	"Basal forebrain region, unspecified"	225	240	13
+83	supraoptic decussation	250	170	64
+84	medial lemniscus decussation	65	150	255
+85	pyramidal decussation	114	9	212
+93	Bed nucleus of the stria terminalis	0	8	182
+94	Pretectal region	255	87	30
+95	Cornu ammonis 3	165	131	107
+96	Dentate gyrus	91	45	10
+97	Cornu ammonis 2	255	255	0
+98	Cornu ammonis 1	217	104	13
+99	Fasciola cinereum	255	0	0
+100	Subiculum	255	192	0
+108	Postrhinal cortex	40	112	130
+109	Presubiculum	80	123	175
+110	Parasubiculum	23	54	96
+112	Perirhinal area 35	205	51	255
+113	Perirhinal area 36	112	48	160
+114	Medial entorhinal cortex	122	187	51
+115	Lateral entorhinal cortex	90	111	47
+119	Vestibular apparatus	0	144	55
+120	Cochlea	0	255	28
+121	Cochlear nerve	253	148	0
+122	Vestibular nerve	253	50	0
+123	"Ventral cochlear nucleus, granule cell layer"	0	12	255
+125	4th ventricle	52	29	144
+126	"Dorsal cochlear nucleus, molecular layer"	92	156	211
+127	"Dorsal cochlear nucleus, fusiform and granule layer"	0	80	156
+128	"Dorsal cochlear nucleus, deep core"	197	238	255
+129	acoustic striae	255	217	0
+130	trapezoid body	213	255	0
+131	Nucleus of the trapezoid body	0	255	81
+132	Superior paraolivary nucleus	0	238	255
+133	Medial superior olive	219	239	61
+134	Lateral superior olive	35	76	190
+135	Superior periolivary region	1	153	21
+136	Ventral periolivary nuclei	0	174	255
+137	"Lateral lemniscus, ventral nucleus"	255	0	115
+138	"Lateral lemniscus, intermediate nucleus"	171	16	91
+139	"Lateral lemniscus, dorsal nucleus"	108	18	91
+140	"lateral lemniscus, commissure"	255	29	0
+141	"lateral lemniscus, unspecified"	255	166	0
+142	"Inferior colliculus, dorsal cortex"	206	255	142
+143	"Inferior colliculus, central nucleus"	0	238	254
+145	"Inferior colliculus, external cortex"	48	136	203
+146	"inferior colliculus, brachium"	176	58	72
+150	"Medial geniculate body, marginal zone"	255	47	242
+151	Primary auditory area	255	215	0
+152	"Secondary auditory area, dorsal part"	240	255	255
+153	"Secondary auditory area, ventral part"	216	191	216
+157	"external medullary lamina, auditory radiation"	244	156	255
+158	"Ventral cochlear nucleus, anterior part"	34	152	255
+159	"Ventral cochlear nucleus, posterior part"	0	230	207
+160	"Ventral cochlear nucleus, cap area"	0	255	106
+162	Spiral ganglion	185	255	233
+163	Nucleus sagulum	99	205	0
+164	"Reticular (pre)thalamic nucleus, auditory segment"	110	0	255
+180	lateral olfactory tract	255	0	221
+181	"Piriform cortex, layer 1"	0	204	255
+182	"Piriform cortex, layer 2"	0	0	254
+183	"Piriform cortex, layer 3"	165	120	221
+184	"Nucleus accumbens, core"	230	216	250
+187	"Substantia nigra, reticular part"	99	197	18
+188	"Substantia nigra, compact part"	255	255	127
+189	"Substantia nigra, lateral part"	0	159	159
+192	"Nucleus accumbens, shell"	88	47	108
+193	Ventral pallidum	0	162	255
+195	"Globus pallidus external, medial part"	255	85	255
+196	Ventral tegmental area	127	255	212
+197	Caudate putamen	129	79	155
+198	"Globus pallidus external, lateral part"	200	25	200
+199	"Ventral striatal region, unspecified"	220	20	60
+200	"Reticular (pre)thalamic nucleus, unspecified"	0	217	255
+201	Peripeduncular nucleus	183	199	136
+204	Pregeniculate nucleus	255	25	0
+205	Dorsal lateral geniculate nucleus	255	226	0
+206	Lateral habenular nucleus	217	108	0
+207	Medial habenular nucleus	205	0	24
+208	Posterior intralaminar nucleus	228	112	214
+210	"Posterior thalamic nuclear group, triangular part"	255	255	200
+211	Parataenial thalamic nucleus	205	0	6
+213	Anterodorsal thalamic nucleus	131	10	121
+214	"Anteroventral thalamic nucleus, dorsomedial part"	239	121	218
+215	"Anteroventral thalamic nucleus, ventrolateral part"	101	35	142
+216	Rhomboid thalamic nucleus	0	255	17
+218	Xiphoid thalamic nucleus	35	255	236
+219	Reuniens thalamic nucleus	255	170	0
+221	Ventromedial thalamic nucleus	0	185	126
+222	Submedius thalamic nucleus	130	0	217
+223	Angular thalamic nucleus	139	93	139
+227	Ventral posteromedial thalamic nucleus	255	0	254
+228	"Laterodorsal thalamic nucleus, dorsomedial part"	255	123	0
+229	"Laterodorsal thalamic nucleus, ventrolateral part"	43	153	31
+230	Posterior thalamic nucleus	255	255	2
+231	Ventrolateral thalamic nucleus	170	170	255
+232	"Mediodorsal thalamic nucleus, lateral part"	255	85	127
+233	"Mediodorsal thalamic nucleus, central part"	85	170	0
+235	"Zona incerta, dorsal part"	216	191	217
+236	"Zona incerta, ventral part"	75	200	138
+238	"Zona incerta, A13 dopamine cells"	194	71	79
+239	pretectothalamic lamina	219	143	247
+240	"Mediodorsal thalamic nucleus, medial part"	170	255	255
+242	Paraventricular thalamic nuclei (anterior and posterior)	156	51	51
+246	Paracentral thalamic nucleus	240	248	255
+247	Central medial thalamic nucleus	224	182	64
+248	Central lateral thalamic nucleus	153	50	204
+249	"external medullary lamina, unspecified"	170	255	0
+254	Anteromedial thalamic nucleus	0	85	255
+255	Interanteromedial thalamic nucleus	248	117	222
+257	"Zona incerta, rostral part"	30	144	255
+260	Intermediodorsal thalamic nucleus	160	82	45
+266	"Ventral posterior nucleus of the thalamus, parvicellular part"	0	255	8
+267	Parafascicular thalamic nucleus	255	239	213
+268	Retroreuniens thalamic nucleus	0	0	205
+270	superior cerebellar peduncle and prerubral field	210	182	140
+272	Intergeniculate leaflet	0	0	128
+278	Subparafascicular nucleus	233	150	122
+280	Fields of Forel	255	250	250
+281	Subgeniculate nucleus	147	112	219
+282	Ethmoid-Limitans nucleus	131	50	128
+283	"Lateral posterior thalamic nucleus, lateral part"	199	87	61
+284	"Zona incerta, A11 dopamine cells"	255	182	193
+285	"Lateral posterior thalamic nucleus, mediorostral part"	60	179	113
+286	"Lateral posterior thalamic nucleus, mediocaudal part"	255	235	205
+287	"Zona incerta, caudal part"	255	228	196
+290	intramedullary thalamic area	155	148	111
+291	internal medullary lamina	255	92	10
+293	Ventral anterior thalamic nucleus	255	136	0
+294	Ventral posterolateral thalamic nucleus	171	86	62
+295	"Medial geniculate body, dorsal division"	239	163	0
+297	"Medial geniculate body, medial division"	10	244	217
+298	"Medial geniculate body, ventral division"	131	58	31
+299	"Medial geniculate body, suprageniculate nucleus"	10	244	150
+400	Ventrolateral orbital area	255	0	1
+401	Lateral orbital area	255	174	201
+402	Ventral orbital area	200	191	231
+403	Medial orbital area	63	72	204
+404	Dorsolateral orbital area	185	122	87
+405	Prelimbic area	163	73	164
+406	Secondary motor area	0	162	232
+407	Frontal association area 3	136	0	21
+408	Primary motor area	153	217	234
+409	"Agranular insular cortex, ventral area"	255	201	14
+410	Agranular insular cortex dorsal area 	255	127	39
+411	Cingulate area 1	0	128	128
+412	Claustrum	153	217	200
+413	Infralimbic area	34	177	76
+414	Dysgranular insular cortex	255	242	0
+416	Granular insular cortex	239	228	176
+417	"Primary somatosensory area, forelimb representation"	185	14	131
+418	"Primary somatosensory area, dysgranular zone"	237	28	36
+420	"Primary somatosensory area, face representation"	255	128	192
+422	Secondary somatosensory area	200	100	250
+423	"Primary somatosensory area, hindlimb representation"	136	100	21
+424	"Agranular insular cortex, posterior area "	181	230	29
+425	"Primary somatosensory area, barrel field"	120	177	76
+427	Retrosplenial dysgranular area	200	73	164
+429	"Primary somatosensory area, trunk representation"	225	150	201
+430	Retrosplenial granular area	25	100	200
+432	"Parietal association cortex, lateral area"	255	240	29
+433	"Parietal association cortex, medial area"	108	0	108
+436	"Parietal association cortex, posterior area "	128	0	64
+442	Primary visual area	84	52	35
+443	"Secondary visual area, lateral part"	255	100	100
+444	Temporal association cortex	0	128	0
+448	"Secondary visual area, medial part"	128	0	100
+500	Endopiriform nucleus	1	10	100
+501	"Amygdaloid area, unspecified"	2	20	200
+502	Nucleus of the lateral olfactory tract	230	184	67
